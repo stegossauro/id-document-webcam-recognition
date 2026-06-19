@@ -1,0 +1,23 @@
+# Dipendenze del progetto "Viso + documento" (lorenzo.py).
+# Installa con:  python3 -m pip install -r requirements.txt
+
+# Azure Face (rilevamento volti)
+azure-ai-vision-face
+
+# Azure Vision Image Analysis (OCR/READ: lettore documento predefinito)
+azure-ai-vision-imageanalysis
+
+# Azure Document Intelligence (lettura documento alternativa)
+azure-ai-formrecognizer
+
+# Azure Speech (attivazione vocale + voce Isabella)
+azure-cognitiveservices-speech
+
+# OpenAI vision (lettore documento preferito, se c'e' un deployment vision)
+openai
+
+# Webcam e disegno a schermo
+opencv-python
+
+# Lettura del file .env
+python-dotenv

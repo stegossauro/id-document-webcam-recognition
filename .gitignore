@@ -1,0 +1,20 @@
+# --- Secrets (NEVER commit real credentials) ---
+.env
+*.key
+
+# --- Saved/scanned documents (personal data, created at runtime) ---
+documenti_letti/
+debug_ritagli/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# --- OS / editor ---
+.DS_Store
+.idea/
+.vscode/
+*.swp
