@@ -2,7 +2,7 @@
 
 import azure.cognitiveservices.speech as speechsdk
 
-from costanti import PAROLE_ATTIVAZIONE
+from constants import PAROLE_ATTIVAZIONE
 
 
 def parla(speech_config, testo):

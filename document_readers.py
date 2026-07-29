@@ -16,7 +16,7 @@ import cv2
 from azure.ai.vision.imageanalysis.models import VisualFeatures
 
 from util import val
-from costanti import PREFERISCI_OPENAI, SUPER_PROMPT
+from constants import PREFERISCI_OPENAI, SUPER_PROMPT
 
 
 def risultato_vuoto(messaggio):

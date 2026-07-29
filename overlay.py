@@ -2,7 +2,7 @@
 
 import cv2
 
-from costanti import BLU, VERDE, ARANCIO, GRIGIO
+from constants import BLU, VERDE, ARANCIO, GRIGIO
 
 
 def nitidezza(frame):

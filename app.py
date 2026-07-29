@@ -19,11 +19,11 @@ import threading
 import cv2
 
 from config import configura
-from voce import parla, ascolta_attivazione
-from volti import rileva_volti
-from lettori import scegli_metodo, crea_lettore, risultato_vuoto
-from disegno import disegna, nitidezza
-from costanti import (INTERVALLO_DOCUMENTO, MAX_INTERVALLO_DOCUMENTO, INTERVALLO_VOLTI,
+from voice_io import parla, ascolta_attivazione
+from face import rileva_volti
+from document_readers import scegli_metodo, crea_lettore, risultato_vuoto
+from overlay import disegna, nitidezza
+from constants import (INTERVALLO_DOCUMENTO, MAX_INTERVALLO_DOCUMENTO, INTERVALLO_VOLTI,
                       TENTATIVI_PER_AVVISO_VOCALE, SOGLIA_FUOCO, SECONDI_PRIMA_DI_CHIUDERE,
                       TIMEOUT_RICONOSCIMENTO, CARTELLA_SALVATAGGI)
 
