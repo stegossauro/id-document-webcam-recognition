@@ -48,7 +48,7 @@ All required fields read? ──► save JSON + Azure Speech confirmation ──
 | `overlay.py` | On-frame drawing and focus estimation |
 | `constants.py` | Tunable constants and the OpenAI prompt |
 
-[INSERT BRIEF LOGIC DESCRIPTION HERE — how the reader-selection fallback logic decides between OCR, Document Intelligence, and OpenAI vision]
+**Reader selection.** `scegli_metodo()` picks the reader once at startup and, as currently written, chooses between exactly two of the three implementations. It tries OpenAI vision only when the `PREFERISCI_OPENAI` constant is enabled *and* an OpenAI client and model name are both configured; it then sends a small synthetic test image and treats the reader as available only if that call returns without raising. Any exception falls through to Azure Vision OCR, which is also the unconditional default — and since `PREFERISCI_OPENAI` currently ships as `False` (o4-mini proved unreliable on real photos), OCR is the path taken out of the box. The Document Intelligence reader (`leggi_con_di`, `prebuilt-idDocument`) is fully implemented and can be instantiated via `crea_lettore("di", cfg)`, but no code path selects it automatically; it is opt-in only.
 
 ## Setup & Run
 
